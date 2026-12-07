@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+# Large generated dataset (106 MB) -- recreate with: python generate_dataset.py
+dataset.csv
